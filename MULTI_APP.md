@@ -8,9 +8,10 @@
 | Admin | `https://admin.daizima.com` | `http://127.0.0.1:3022` | `:3022` |
 | User | `https://user.daizima.com` | `http://127.0.0.1:3023` | `:3023` |
 | Content | `https://content.daizima.com` | `http://127.0.0.1:3024` | `:3024` |
+| Link map | `https://links.daizima.com` | `http://127.0.0.1:3025` | `:3025` — **هنوز نصب نشده.** اپ: [`sitemap-link-map`](../sitemap-link-map/README.md). nginx: [`_remote-nginx-linkmap.conf`](_remote-nginx-linkmap.conf) |
 | Mail | ~~`mail.daizima.com`~~ | — | **حذف شد (۲۰۲۶-۱۱-۰۳):** وایلدکارد DNS/`MX`/vhost — ایمیل نداریم؛ جزئیات در [`_remote-nginx-mail.conf`](_remote-nginx-mail.conf) |
 
-Content Platform + Content Bot: [`CONTENT_APP.md`](CONTENT_APP.md) — nginx: [`_remote-nginx-content.conf`](_remote-nginx-content.conf).
+Content Platform: [`CONTENT_APP.md`](CONTENT_APP.md) — nginx: [`_remote-nginx-content.conf`](_remote-nginx-content.conf).
 
 **مهم:** هر ساب‌دامین بدون `server_name` روی این VPS به **اولین** vhost SSL (معمولاً admin) می‌افتد. **وایلدکارد `*.daizima.com` را برنگردان** مگر همهٔ ساب‌دامین‌های لازم رکورد A صریح داشته باشند — وگرنه hostهایی مثل `mail.` دوباره با گواهی نامعتبر ایندکس می‌شوند.
 

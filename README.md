@@ -42,20 +42,12 @@
 | `user.daizima.com` | user | `3023` |
 | `content.daizima.com` | content | `3024` |
 
-## Content Bot (بک‌اند)
+## Content App
 
-API و صف Content Bot با همان دیپلوی بک‌اند می‌آید. ساب‌دامین Content هنوز gated است.
+ساب‌دامین `content.daizima.com` پابرجاست، اما منطق قبلی تولید محتوا از فرانت و بک‌اند
+حذف شده تا بازنویسی جدید از صفر انجام شود.
 
-**[`CONTENT_APP.md`](CONTENT_APP.md)** — env، Cloudflare Worker، تأیید بعد از دیپلوی.
-
-خلاصه قبل از `./deploy/deploy-from-local.sh backend --skip-pull`:
-
-| موضوع | عمل |
-|--------|-----|
-| Worker | کد `workers/content-bot-llm/src/index.js` روی CF Deploy باشد |
-| `deploy.local.env` | `CONTENT_BOT_LLM_*` + `REDIS_QUEUE_RETRY_AFTER=660` |
-| مدل | `gemini-flash-lite-latest` (پایدارتر از flash-lite قدیمی) |
-| URL پروداکشن | Worker `*.workers.dev` — نه `host.docker.internal` |
+**[`CONTENT_APP.md`](CONTENT_APP.md)** — وضعیت فعلی اپ content و اسکلت باقی‌مانده.
 
 ## WebSocket (Reverb) + کش محصول / Cloudflare
 
